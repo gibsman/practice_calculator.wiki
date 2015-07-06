@@ -1,1 +1,1 @@
-Welcome to the practice_calculator wiki!
+Welcome to the simple calculator project!
